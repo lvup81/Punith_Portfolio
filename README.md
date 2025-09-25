@@ -1,12 +1,40 @@
-# React + Vite
+# S.V. Punith Kumar - Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio website showcasing my skills, projects, and contact information. This website is built with **React.js**, **Tailwind CSS**, and integrates animated interactions using **Framer Motion**. Backend functionality like sending emails is handled with **EmailJS**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+### Home Section
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Animated skill icons (React, Spring Boot, Docker, Java, MySQL) floating dynamically.
+- Profile image with hover effects.
+- Quick links to projects and contact section.
+
+### About Section
+
+- Detailed overview of my skills, both frontend and backend.
+- Education and highlights section.
+- Animated technology badges for skills.
+
+### Projects Section
+
+- Featured projects with descriptions, technologies, and GitHub links.
+- Animated project cards on hover.
+- Technologies used are highlighted with badge animations.
+
+### Contact Section
+
+- Contact form integrated with **EmailJS** for sending messages.
+- Social links (LinkedIn, GitHub, Email) with hover animations.
+- Floating phone icon animation to indicate contact number.
+- Resume download link for users.
+
+---
+
+## 💻 Tech Stack
+
+- **Frontend:** React.js, Tailwind CSS, Framer Motion
+- **Backend (optional / simulated):** EmailJS
+- **Tools & Technologies:** Java, Spring Boot, MySQL, Docker, RabbitMQ, Microservices
